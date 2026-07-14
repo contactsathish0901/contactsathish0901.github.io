@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sathish Gunasekaran | Principal DevOps & Platform Engineer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+background:#050816;
+color:#fff;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+top:-30%;
+left:-30%;
+width:800px;
+height:800px;
+background:radial-gradient(circle,#00d4ff33,transparent 70%);
+filter:blur(100px);
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+bottom:-30%;
+right:-20%;
+width:700px;
+height:700px;
+background:radial-gradient(circle,#7c3aed33,transparent 70%);
+filter:blur(100px);
+z-index:-2;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(10,15,35,.6);
+backdrop-filter:blur(20px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav h2{
+color:#00d4ff;
+font-size:24px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+section{
+padding:120px 10%;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:100vh;
+gap:60px;
+}
+
+.hero-text{
+max-width:700px;
+}
+
+.hero h1{
+font-size:58px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero h2{
+color:#00d4ff;
+font-size:28px;
+margin-bottom:25px;
+font-weight:400;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+color:#d9d9d9;
+}
+
+.highlight{
+color:#00d4ff;
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 28px;
+background:#00d4ff;
+border-radius:40px;
+text-decoration:none;
+color:#000;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 30px rgba(0,212,255,.35);
+}
+
+.btn-outline{
+background:transparent;
+color:#fff;
+border:2px solid #00d4ff;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.1);
+border-radius:20px;
+padding:35px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 50px rgba(0,212,255,.18);
+}
+
+.title{
+font-size:38px;
+margin-bottom:50px;
+text-align:center;
+}
+
+.title span{
+color:#00d4ff;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.skill{
+padding:20px;
+text-align:center;
+border-radius:15px;
+background:rgba(255,255,255,.04);
+transition:.3s;
+}
+
+.skill:hover{
+background:#00d4ff;
+color:#000;
+transform:translateY(-5px);
+font-weight:bold;
+}
+
+.timeline{
+display:grid;
+gap:25px;
+}
+
+.timeline .card{
+border-left:4px solid #00d4ff;
+}
+
+.certs{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.badge{
+padding:15px 25px;
+background:#00d4ff22;
+border:1px solid #00d4ff;
+border-radius:50px;
+font-weight:600;
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+color:#bbb;
+}
+
+.socials{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.socials a{
+text-decoration:none;
+color:#00d4ff;
+font-size:18px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>SG</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text fade">
+
+<h1>Hi, I'm <span class="highlight">Sathish Gunasekaran</span></h1>
+
+<h2>Principal DevOps & Platform Engineer</h2>
+
+<p>
+
+14+ years of experience designing, automating and managing secure,
+scalable cloud-native platforms across AWS, Azure and Google Cloud.
+Passionate about Platform Engineering, Kubernetes, Cloud Architecture,
+Infrastructure Automation, GitOps and building resilient systems.
+
+</p>
+
+<div class="buttons">
+
+<a href="#about" class="btn">Learn More</a>
+
+<a href="#contact" class="btn btn-outline">Connect</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title fade">About <span>Me</span></h2>
+
+<div class="card fade">
+
+<p style="line-height:2;font-size:18px;">
+
+I'm a Principal DevOps & Platform Engineer with over 14 years of IT
+experience specializing in secure, scalable cloud-native infrastructure
+and platform engineering.
+
+<br><br>
+
+My expertise spans AWS, Microsoft Azure and Google Cloud Platform with
+strong experience in Kubernetes, OpenShift, Infrastructure as Code,
+GitOps, CI/CD automation and enterprise platform reliability.
+
+<br><br>
+
+Throughout my career, I've designed and optimized enterprise DevOps
+platforms enabling engineering teams to deliver software faster,
+more securely and with greater operational efficiency.
+
+<br><br>
+
+I enjoy solving complex infrastructure challenges, improving
+system reliability, reducing deployment risks and leading cloud
+transformation initiatives.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title fade">Technical <span>Skills</span></h2>
+
+<div class="grid fade">
+
+<div class="skill">AWS</div>
+
+<div class="skill">Microsoft Azure</div>
+
+<div class="skill">Google Cloud Platform</div>
+
+<div class="skill">Kubernetes</div>
+
+<div class="skill">OpenShift</div>
+
+<div class="skill">Docker</div>
+
+<div class="skill">Helm</div>
+
+<div class="skill">Terraform</div>
+
+<div class="skill">Ansible</div>
+
+<div class="skill">GitHub Actions</div>
+
+<div class="skill">Jenkins</div>
+
+<div class="skill">ArgoCD</div>
+
+<div class="skill">GitOps</div>
+
+<div class="skill">Istio Service Mesh</div>
+
+<div class="skill">HashiCorp Vault</div>
+
+<div class="skill">Prometheus</div>
+
+<div class="skill">Grafana</div>
+
+<div class="skill">ELK Stack</div>
+
+<div class="skill">Loki</div>
+
+<div class="skill">Linux</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">Shell Scripting</div>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2 class="title fade">What I <span>Do</span></h2>
+
+<div class="timeline fade">
+
+<div class="card">
+
+<h3>Platform Engineering</h3>
+
+<p>
+
+Design and build scalable internal developer platforms that improve
+developer productivity, standardization and reliability.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Cloud Architecture</h3>
+
+<p>
+
+Design secure, highly available and cost-effective cloud solutions
+across AWS, Azure and Google Cloud.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Infrastructure Automation</h3>
+
+<p>
+
+Automate infrastructure provisioning using Terraform,
+Ansible and Infrastructure as Code best practices.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>DevOps & CI/CD</h3>
+
+<p>
+
+Build modern CI/CD pipelines using GitHub Actions,
+Jenkins, Docker and Kubernetes to enable continuous delivery.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Observability & Reliability</h3>
+
+<p>
+
+Implement monitoring, logging and alerting solutions using
+Prometheus, Grafana, Loki and ELK while improving platform reliability.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2 class="title fade">Professional <span>Certifications</span></h2>
+
+<div class="certs fade">
+
+<div class="badge">
+Certified Kubernetes Administrator (CKA)
+</div>
+
+<div class="badge">
+Certified Kubernetes Security Specialist (CKS)
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title fade">Let's <span>Connect</span></h2>
+
+<div class="card fade">
+
+<p style="font-size:20px;line-height:2;text-align:center">
+
+I'm always interested in connecting with technology leaders,
+engineering teams and organizations working on
+
+<strong style="color:#00d4ff;">
+
+DevOps • Platform Engineering • Kubernetes • Cloud Architecture •
+Site Reliability Engineering • Automation
+
+</strong>
+
+<br><br>
+
+Let's build resilient cloud platforms together.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 style="color:#00d4ff;margin-bottom:10px;">
+Sathish Gunasekaran
+</h2>
+
+<p>
+Principal DevOps & Platform Engineer
+</p>
+
+<div class="socials">
+
+<a href="#">LinkedIn</a>
+
+<a href="#">GitHub</a>
+
+<a href="#">Email</a>
+
+</div>
+
+<br>
+
+<p>
+© 2026 Sathish Gunasekaran. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
+
+</script>
+
+</body>
+</html>
